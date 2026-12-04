@@ -10,6 +10,7 @@ sources:
 resources:
   shared:
     include:
+      - skill/agents-md-maintainer
       - skill/context-hub
       - skill/feature-implementation
       - skill/terraform-modules

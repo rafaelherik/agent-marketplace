@@ -12,6 +12,7 @@ Factory Droid, Cursor, Windsurf, Gemini CLI, Devin CLI, Codex, and OpenCode.
 
 | Skill | Purpose |
 | --- | --- |
+| [agents-md-maintainer](docs/skills/agents-md-maintainer.md) | Review, restructure or update a repository's AGENTS.md files. |
 | [context-hub](skills/context-hub/SKILL.md) | Verify third-party API usage against documentation for the project's dependency versions. |
 | [feature-implementation](docs/skills/feature-implementation.md) | Clarify, design, plan, implement, review and approve a feature with specialist agents. |
 | [terraform-modules](docs/skills/terraform-modules.md) | Create, review, refactor, document, and test reusable Terraform modules. |
@@ -50,6 +51,7 @@ sources:
 resources:
   shared:
     include:
+      - skill/agents-md-maintainer
       - skill/context-hub
       - skill/feature-implementation
       - skill/terraform-modules
