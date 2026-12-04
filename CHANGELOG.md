@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.0](https://github.com/rafaelherik/agent-marketplace/compare/v1.2.0...v1.3.0) (2026-12-04)
+
+
+### Features
+
+* add new agent maintainer skill ([#11](https://github.com/rafaelherik/agent-marketplace/issues/11)) ([6cce7a9](https://github.com/rafaelherik/agent-marketplace/commit/6cce7a9cd8fd02238feebe9521c00b9bbc8bbc3d))
+
 ## [1.2.0](https://github.com/rafaelherik/agent-marketplace/compare/v1.1.0...v1.2.0) (2026-11-27)
 
 
